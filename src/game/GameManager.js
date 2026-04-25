@@ -76,13 +76,14 @@ export class GameManager {
       const type = types[Math.floor(Math.random() * types.length)]
       const value = this.getDollValue(type)
       const pos = gridPositions[i]
+      const dollRadius = 0.4
       
       const doll = new Doll(
         this.engine,
         type,
         {
           x: pos.x,
-          y: groundY + doll.radius,
+          y: groundY + dollRadius,
           z: pos.z
         },
         value

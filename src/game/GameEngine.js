@@ -94,7 +94,7 @@ export class GameEngine {
       shape: new CANNON.Plane(),
       position: new CANNON.Vec3(0, -0.5, 0)
     })
-    floorBody.quaternion.setFromEulerAngles(-Math.PI / 2, 0, 0)
+    floorBody.quaternion.setFromEuler(-Math.PI / 2, 0, 0)
     this.world.addBody(floorBody)
   }
 
